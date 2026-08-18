@@ -1,5 +1,5 @@
 import { Router } from "express";
-import { registerUser, forgetPassword, loginUser } from "../controllers/user.contoller.js";
+import { registerUser, forgetPassword, loginUser } from "../controllers/user.Contoller.js";
 
 const userRouter = Router();
 userRouter.post("/register", registerUser);

@@ -1,5 +1,5 @@
 import {Router } from "express";
-import { registerDoctor, getAllDoctors, getOneDoctor } from "../controllers/doctor.controllers.js";
+import { registerDoctor, getAllDoctors, getOneDoctor } from "../controllers/doctor.Controller.js";
 
 const doctorRouter = Router();
 

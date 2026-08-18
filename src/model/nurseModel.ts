@@ -4,7 +4,7 @@ interface nurse {
     shift: string,
     department: string,
     liscenseNumber: string,
-    user: mongoose.Schema.Types.ObjectId
+    user: mongoose.Types.ObjectId
 }
 
 interface inurse extends nurse, mongoose.Document {}
@@ -25,9 +25,12 @@ const nurseSchema = new mongoose.Schema<inurse> (
             required: true,
         },
          user: {
-        type: mongoose.Schema.Types.ObjectId,
-        ref: "User",
+        type: mongoose.Types.ObjectId,
+        ref: "user",
         required: true,
     },
     }
 )
+  export const nurseModel = mongoose.model<nurse>("nurse", nurseSchema)
+
+  export default nurseModel
